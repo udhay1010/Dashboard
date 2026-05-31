@@ -1,0 +1,76 @@
+body {
+    font-family: 'Google Sans Flex', Montserrat;
+    padding-top: 72px;
+}
+
+body.academics-page {
+    padding-top: 0;
+}
+
+body.music-page {
+    padding-top: 0;
+}
+
+.music-hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.music-hero p {
+    color: #6c757d;
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+.music-grid {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.music-card {
+    width: 100%;
+    max-width: 360px;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+}
+
+body.dark-mode .navbar-brand,
+body.dark-mode .nav-link,
+body.dark-mode .navbar-toggler {
+    color: #ffffff !important;
+}
+
+body.dark-mode .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+body.dark-mode .container.bg-secondary {
+    background-color: #2a2a2a !important;
+}
+
+body.dark-mode .text-dark {
+    color: #ffffff !important;
+}
+
+body.dark-mode .card {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #444444;
+}
+
+body.dark-mode .offcanvas {
+    background-color: #1f1f1f !important;
+    color: #ffffff;
+}
+
+body.dark-mode .btn-close {
+    filter: invert(1);
+}

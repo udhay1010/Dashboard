@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Games</title>
+
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<body>
+     <a href="../HTML/home.html" class="nav-link d-flex align-items-center justify-content-end p-2" aria-label="Home">
+            <i class="bi bi-house-heart fs-3"></i>
+        </a>
+    <div class="container">
+       
+        <div class="row">
+            <div class="col1">
+                <h1  class="display-1 text-primary fw-bold">🎯Guess the Number</h1>
+                <h1  class="display-4 text-secondary">Think you can read computer's mind? Guess the Secret number and find out! (1 To 10)</h1>
+            </div>
+            <div class="col2 m-2 display-5 ">
+                <input id="Guessnumber" class="rounded-pill >
+            </div>
+            
+            <div class="col3">
+                <button onclick="check()" class="btn btn-danger px-5 py-2">Check</button>
+            </div>
+
+             <div class="col4 display-6">
+                <p id="message">You are right/Wrong</p>
+             </div>
+             <div class="col5 display-6">
+                <p id="score" >Score:10</p>
+            </div>
+      
+        </div>
+
+        <script>
+            var Guessnumber = document.getElementById("Guessnumber")
+            var message = document.getElementById("message")
+            var score = document.getElementById("score")
+            var randomnumber = Math.floor(Math.random()*10)+1
+
+             var totalscore=10
+            function check()
+            {
+                var guess = Number(Guessnumber.value)
+                if(guess == randomnumber)
+                {
+                message.textContent = "Right!"
+            }
+            else{
+                totalscore = totalscore - 1
+                score.textContent = "Score:"+totalscore
+                message.textContent = "Wrong!"
+
+            }
+            }
+        </script>
+    
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
+
+
